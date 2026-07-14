@@ -1,0 +1,12 @@
+{
+  "nodes": ["N1", "N2", "N3", "N4"],
+  "links": [
+    {"src": "N1", "dst": "N2", "loss_rate": 0.0, "min_delay_ms": 1.0, "max_delay_ms": 2.0},
+    {"src": "N2", "dst": "N1", "loss_rate": 0.0, "min_delay_ms": 1.0, "max_delay_ms": 2.0},
+    {"src": "N2", "dst": "N3", "loss_rate": 0.0, "min_delay_ms": 1.0, "max_delay_ms": 2.0},
+    {"src": "N3", "dst": "N2", "loss_rate": 0.0, "min_delay_ms": 1.0, "max_delay_ms": 2.0},
+    {"src": "N3", "dst": "N4", "loss_rate": 0.0, "min_delay_ms": 1.0, "max_delay_ms": 2.0},
+    {"src": "N4", "dst": "N3", "loss_rate": 0.0, "min_delay_ms": 1.0, "max_delay_ms": 2.0}
+  ],
+  "update_interval": 2.0
+}

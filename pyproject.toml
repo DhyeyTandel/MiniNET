@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mininet-sim"
+version = "0.1.0"
+description = "A from-scratch simulator of a TCP-like reliable transport protocol and a Distance Vector routing protocol."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Dhyey Tandel" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "click",
+    "rich",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest",
+    "pytest-cov",
+]
+dev = [
+    "ruff",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+mininet = "mininet_sim.cli.main:main"
+
